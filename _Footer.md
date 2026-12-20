@@ -1,0 +1,1 @@
+This wiki is generated from the [documents folder](https://github.com/SunnyM00n/anno-toolbox/tree/v0.6.0/docs) of the repository at `v0.6.0`. Edit the documents there: a page changed here is overwritten the next time the wiki is published.
