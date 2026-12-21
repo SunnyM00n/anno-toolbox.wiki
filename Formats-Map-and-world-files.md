@@ -37,7 +37,7 @@ The three kinds of element:
 | 1 | a **random slot**: the map generator puts a pool island there | `Position`, `Size` (absent Small, 1 Medium, 2 Large, 3 XL), `Difficulty`, `Config/Type/id` (absent Normal), 117 `Locked` | 1,024 / 1,498 |
 | 2 | a **start position**: where a player's ships start | `Position` only (117 `Locked`) | 87 / 234 |
 
-Island types (`IslandType`, the same ids in both games, [`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.0/docs/formats/enums-117.md)): 0 Normal, 1 Starter, 2 Decoration, 3 Third party, 4 Pirate, 5 Cliff island, 6 Reserved for a player, 7 Volcanic (117).
+Island types (`IslandType`, the same ids in both games, [`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.1/docs/formats/enums-117.md)): 0 Normal, 1 Starter, 2 Decoration, 3 Third party, 4 Pirate, 5 Cliff island, 6 Reserved for a player, 7 Volcanic (117).
 
 The size classes and their largest island come from the game's `MapGenerator` asset (2002538).
 117 has Small 256, Medium 320, Large and XL 432, and Continental 2048.

@@ -26,7 +26,7 @@ Everything is in `data.a7s`, under `MetaGameManager`, except the start emperor o
 | Each emperor | a `MetaGameObjectManager/MetaObjectMap/#1` entry whose `guid` is the emperor and which holds a `MetaEmperor` tag | the entry also holds `MetaParticipant`, `MetaDiplomacy`, `IslandOwner` and the like, as every participant's |
 | The reputation book | `MetaEmperor/ReputationMap` of each emperor | pairs: a u32 key (a participant's GUID), then a `#1` record (below). Only the emperor who reigns keeps entries; the others' books were empty in every sample |
 | The emperor's own state | `MetaEmperor`: `PendingConsulDecisions`, `PendingRebellionDecisions`, `PendingEmperorChangeDecision`, `PendingRebellionCapitulationStoryline`, `PendingZoneChangedStoryline`, `PossibleConsuls`, `LastRebellionLoyalists`, `LastRebellionRebels`, `LastRebellionEndTime`; `RebellionWaveHandler` while a rebellion runs | empty in every sample but one, a save during a rebellion |
-| The relation | `DiplomacyManager/Relations`: a record with `FirstParticipant` (the emperor), `SecondParticipant`, `State/id`, `SubStates` | `State/id` is a `DiplomacyState` data id ([`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.0/docs/formats/enums-117.md)): Peace (1) between every emperor and the player and the rivals in all samples. The game offers no diplomatic action with the emperor |
+| The relation | `DiplomacyManager/Relations`: a record with `FirstParticipant` (the emperor), `SecondParticipant`, `State/id`, `SubStates` | `State/id` is a `DiplomacyState` data id ([`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.1/docs/formats/enums-117.md)): Peace (1) between every emperor and the player and the rivals in all samples. The game offers no diplomatic action with the emperor |
 | Conditions | `ConditionManager/Conditions`: conditions of type `ActiveEmperor` (188) with `EmperorParticipant` | the emperor the condition asks for (from its asset: about 200 triggers of the game name Calidus). They name an emperor, not the one who reigns |
 | The campaign | `QuestManager/CampaignHandler`: `ActiveChapter`, `CampaignProgress`, the component lists, `DeadEmperors` | every child empty outside the campaign; how a completed one is marked: "The campaign" below |
 
@@ -66,7 +66,7 @@ Note: read. The autosave with the rebellion is.
 ## The campaign
 
 A campaign save is one whose `CampaignHandler` holds anything; outside a campaign every child is empty. Its stage is
-`ActiveChapter/id`, a `QuestCampaignChapter` data id ([`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.0/docs/formats/enums-117.md)): Act 1
+`ActiveChapter/id`, a `QuestCampaignChapter` data id ([`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.1/docs/formats/enums-117.md)): Act 1
 chapters 1 to 3 are 0, 8, 9; Act 2 chapters 4 to 6 are 1, 10, 11; Act 3 chapters 7 to 9 are 2, 12, 13; and
 **`CampaignCompleted` is 7**. The header's `CorporationProfile/CampaignChapter` holds the same id (for the load
 list).

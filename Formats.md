@@ -15,7 +15,7 @@ The apps that work on the files are in [the app guides](Home#the-apps).
 ## Scripts and data the game declares
 
 - [`lua-api.md`](Formats-Lua-api): Anno 117's Lua interface, with every class, field and method in `lua-api.json`.
-- [`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.0/docs/formats/enums-117.md): every enum of Anno 117.
+- [`enums-117.md`](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.1/docs/formats/enums-117.md): every enum of Anno 117.
 - [`csl.md`](Formats-Csl): Anno 2070's `.csl` scripts.
 
 ## Models, archives and saves

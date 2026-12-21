@@ -1660,4 +1660,4 @@ The classes with every field and method are in `lua-api.json`.
 - `datasets` — 0 fields, 0 methods (`datasets/all_datasets.lua`)
 - `rdgs` — 0 fields, 1 methods (`rdgs/gameobjectidluabindings.lua`)
 
-See also: [Anno 117's enums](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.0/docs/formats/enums-117.md), [The UI editor: the interface files of every game](Apps-Ui-editor).
+See also: [Anno 117's enums](https://github.com/SunnyM00n/anno-toolbox/blob/v0.6.1/docs/formats/enums-117.md), [The UI editor: the interface files of every game](Apps-Ui-editor).
